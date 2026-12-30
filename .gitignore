@@ -1,0 +1,16 @@
+# Build outputs
+/dist
+/data/Generated
+/src/cfg.gen.odin
+
+# Odin artifacts
+/*.exe
+/*.bin
+/*.obj
+/*.dll
+/*.pdb
+/*.ini
+*.res
+
+# Archives
+/*.zip

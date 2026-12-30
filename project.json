@@ -1,0 +1,19 @@
+{
+    "name": "ProjectTemplate",
+    "slug": "projecttemplate",
+    "executable": "ProjectTemplate",
+    "organisation": "SOBMAN",
+    "identifier": "mos.odin.projecttemplate",
+    "version": "0.1.0",
+    "buildNumber": 1,
+    "website": "https://sobman.com/",
+    "copyright": "Copyright (C) 2026 SOBMAN",
+    "odinPackage": "main",
+    "windows": {
+        "fileVersion": "0.1.0.0",
+        "installerGuid": "{A1B2C3D4-E5F6-7890-ABCD-1234567890AB}"
+    },
+    "ios": {
+        "minimumOSVersion": "15.0"
+    }
+}
